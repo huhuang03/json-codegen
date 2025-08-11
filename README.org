@@ -1,0 +1,1 @@
+For now for simply, we gen for all @dataclass
